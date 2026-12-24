@@ -1,5 +1,7 @@
 # ⚡ My Internship Diary — ESD Buxar (SBPDCL)
 
+[![Build APK](https://github.com/R-A-H-U-L-g/Esd-internship/actions/workflows/build-apk.yml/badge.svg)](https://github.com/R-A-H-U-L-g/Esd-internship/actions/workflows/build-apk.yml)
+
 A **lightweight Android app** that walks you through your 4-week vocational training at the
 Electric Supply Division, Buxar — step by step, day by day. Built around your
 **SBPDCL Buxar Training Handbook** (5 sites · 81 questions · safety rules · checklists).
