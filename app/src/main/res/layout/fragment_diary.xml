@@ -121,6 +121,7 @@
         android:layout_margin="16dp"
         android:contentDescription="@string/action_photos"
         android:src="@drawable/ic_edit"
+        app:backgroundTint="@color/sky"
         app:tint="@color/on_primary" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

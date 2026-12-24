@@ -10,9 +10,10 @@
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
-        android:background="@color/primary"
+        android:background="@color/surface"
         app:navigationIcon="@drawable/ic_back"
-        app:titleTextColor="@color/on_primary"
+        android:elevation="4dp"
+        app:titleTextAppearance="@style/ToolbarTitle"
         tools:title="Answer" />
 
     <ScrollView
@@ -29,7 +30,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                app:cardCornerRadius="12dp"
+                app:cardCornerRadius="16dp"
                 app:cardElevation="2dp"
                 app:strokeWidth="0dp">
 

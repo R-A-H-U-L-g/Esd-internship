@@ -9,9 +9,10 @@
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
-        android:background="@color/primary"
+        android:background="@color/surface"
+        android:elevation="4dp"
         app:title="@string/tab_today"
-        app:titleTextColor="@color/on_primary" />
+        app:titleTextAppearance="@style/ToolbarTitle" />
 
     <FrameLayout
         android:id="@+id/container"
@@ -24,6 +25,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/surface"
+        android:elevation="10dp" 
         app:itemIconTint="@color/nav_item_color"
         app:itemTextColor="@color/nav_item_color"
         app:labelVisibilityMode="labeled"
