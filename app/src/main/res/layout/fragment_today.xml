@@ -283,8 +283,9 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="4dp"
                 android:layout_weight="1"
-                android:text="@string/action_journal"
-                android:textSize="12sp" />
+                android:maxLines="1"
+                android:text="@string/quick_journal"
+                android:textSize="13sp" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnAddPhoto"
@@ -292,16 +293,18 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="4dp"
                 android:layout_weight="1"
-                android:text="@string/action_photos"
-                android:textSize="12sp" />
+                android:maxLines="1"
+                android:text="@string/quick_photo"
+                android:textSize="13sp" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnTools"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="@string/action_tools"
-                android:textSize="12sp" />
+                android:maxLines="1"
+                android:text="@string/quick_tools"
+                android:textSize="13sp" />
         </LinearLayout>
 
         <!-- Daily self check -->

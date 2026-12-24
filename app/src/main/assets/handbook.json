@@ -7,12 +7,329 @@
   "24 Dec 2026 – 24 Jan 2027",
   "5 sites · one visit each",
   "Bhojpur (Ara) Electric Supply Circle",
-  "Parts I–VI + Appendices"
+  "Parts I–VII + Appendices"
  ],
  "scope_note": "Prepared for a student of Electrical / Electronics & Communication Engineering undertaking a four-week vocational training at the Electric Supply Division, Buxar, under Bihar State Power Holding Company Limited. Every figure that belongs to the division is left as a blank for you to fill from office records — nothing here is invented to look complete.",
  "generated_on": "2026-12-24",
  "schema_version": "1.0",
- "contents": [],
+ "contents": [
+  {
+   "part_label": "Part I",
+   "part_title": "Where you are — Buxar SBPDCL",
+   "description": "The hierarchy, the offices that actually exist in Buxar, the grid that feeds them, the standards you can quote, and the contact sheet you fill by hand.",
+   "items": [
+    {
+     "number": "1.1",
+     "title": "Where Buxar sits in the BSPHCL family",
+     "anchor": "p1h1"
+    },
+    {
+     "number": "1.2",
+     "title": "The five places in your schedule — full dossier",
+     "anchor": "p1h2"
+    },
+    {
+     "number": "1.3",
+     "title": "Official standards you can quote (report + viva gold)",
+     "anchor": "p1h3"
+    },
+    {
+     "number": "1.4",
+     "title": "Papers and registers to collect (checklist)",
+     "anchor": "p1h4"
+    },
+    {
+     "number": "1.5",
+     "title": "Your own contact sheet — fill by hand on day 1",
+     "anchor": "p1h5"
+    },
+    {
+     "number": "1.6",
+     "title": "Verify-before-you-print list",
+     "anchor": "p1h6"
+    }
+   ]
+  },
+  {
+   "part_label": "Part II",
+   "part_title": "The four-week programme and the field method",
+   "description": "Where the light comes from, who is who (engineers and everyone else), the desk-by-desk programme, the question bank, nameplate data, the glossary, and the report skeleton.",
+   "items": [
+    {
+     "number": "2.1",
+     "title": "Start with the basics: where your light comes from, and where it goes",
+     "anchor": "p2h1"
+    },
+    {
+     "number": "2.2",
+     "title": "Who is who: the engineers AND everyone else",
+     "anchor": "p2h2"
+    },
+    {
+     "number": "2.3",
+     "title": "Your schedule, desk by desk",
+     "anchor": "p2h3"
+    },
+    {
+     "number": "2.4",
+     "title": "The daily routine that makes all of this work",
+     "anchor": "p2h4"
+    },
+    {
+     "number": "2.5",
+     "title": "Question bank for the whole four weeks",
+     "anchor": "p2h5"
+    },
+    {
+     "number": "2.6",
+     "title": "What to record: nameplates and data",
+     "anchor": "p2h6"
+    },
+    {
+     "number": "2.7",
+     "title": "Glossary — the words that must not slip in viva",
+     "anchor": "p2h7"
+    },
+    {
+     "number": "2.8",
+     "title": "Report structure, and six viva traps",
+     "anchor": "p2h8"
+    },
+    {
+     "number": "2.9",
+     "title": "Two things before tomorrow morning",
+     "anchor": "p2h9"
+    }
+   ]
+  },
+  {
+   "part_label": "Part III",
+   "part_title": "One visit per site — the capture playbook",
+   "description": "Because you go once: time budget, physical checklist, questions mapped to a person, and the 'before you leave, collect' list for each of the five sites.",
+   "items": [
+    {
+     "number": "3.1",
+     "title": "The universal one-visit method (applies to all 5 sites)",
+     "anchor": "p3h1"
+    },
+    {
+     "number": "3.2",
+     "title": "The 90-minute write-up (do it the same evening, every site)",
+     "anchor": "p3h2"
+    },
+    {
+     "number": "3.3",
+     "title": "The five numbers that tie all the sites together",
+     "anchor": "p3h3"
+    }
+   ]
+  },
+  {
+   "part_label": "Part IV",
+   "part_title": "Who answers which question, and where",
+   "description": "81 numbered questions, each with the designation to ask, where to find that person, and what to record. Ask in order; each block builds on the last.",
+   "items": [
+    {
+     "number": "4.1",
+     "title": "The people directory: how to identify and address each person",
+     "anchor": "p4h1"
+    },
+    {
+     "number": "4.2",
+     "title": "Site 1 — AEE, D/S (Distribution / Electrical Sub-Division)",
+     "anchor": "p4h2"
+    },
+    {
+     "number": "4.3",
+     "title": "Site 2 — AEE, Buxar Town (urban sub-division)",
+     "anchor": "p4h3"
+    },
+    {
+     "number": "4.4",
+     "title": "Site 3 — AEE (Revenue)",
+     "anchor": "p4h4"
+    },
+    {
+     "number": "4.5",
+     "title": "Site 4 — IT Manager (Assistant IT Manager)",
+     "anchor": "p4h5"
+    },
+    {
+     "number": "4.6",
+     "title": "Site 5 — EEE (TRW), Transformer Repair Workshop",
+     "anchor": "p4h6"
+    },
+    {
+     "number": "4.7",
+     "title": "Five questions to ask everyone, at every site",
+     "anchor": "p4h7"
+    },
+    {
+     "number": "4.8",
+     "title": "How to phrase it so you actually get an answer",
+     "anchor": "p4h8"
+    }
+   ]
+  },
+  {
+   "part_label": "Part V",
+   "part_title": "What you may do, what is forbidden, and safety",
+   "description": "Your legal position as a trainee, the universal do / forbidden / ask-first lists, the five-step safety protocol, and the site-specific restrictions.",
+   "items": [
+    {
+     "number": "5.1",
+     "title": "Your legal position — why this matters",
+     "anchor": "p5h1"
+    },
+    {
+     "number": "5.2",
+     "title": "Universal — these hold at every one of the five places",
+     "anchor": "p5h2"
+    },
+    {
+     "number": "5.3",
+     "title": "The safety protocol — the same five steps, every visit",
+     "anchor": "p5h3"
+    },
+    {
+     "number": "5.4",
+     "title": "Place by place: allowed, restricted, and the safety steps specific to it",
+     "anchor": "p5h4"
+    },
+    {
+     "number": "5.5",
+     "title": "Your daily self-check — 8 questions before you leave each morning",
+     "anchor": "p5h5"
+    }
+   ]
+  },
+  {
+   "part_label": "Part VI",
+   "part_title": "Office craft — getting things done politely",
+   "description": "Why work is slow, the real power map, the ask ladder, priority logic, the timing map, and the Hindi phrasebook for fifteen situations.",
+   "items": [
+    {
+     "number": "6.1",
+     "title": "First, understand why work is \"late\" — it is almost never about you",
+     "anchor": "p6h1"
+    },
+    {
+     "number": "6.2",
+     "title": "The real power map — who actually makes things happen",
+     "anchor": "p6h2"
+    },
+    {
+     "number": "6.3",
+     "title": "Six habits that make an office want to help you",
+     "anchor": "p6h3"
+    },
+    {
+     "number": "6.4",
+     "title": "The ask ladder — how to get one thing priority without pressure",
+     "anchor": "p6h4"
+    },
+    {
+     "number": "6.5",
+     "title": "Priority logic — you have one visit per site, so choose deliberately",
+     "anchor": "p6h5"
+    },
+    {
+     "number": "6.6",
+     "title": "Timing map — when to ask whom",
+     "anchor": "p6h6"
+    },
+    {
+     "number": "6.7",
+     "title": "The phrasebook — what to say, where",
+     "anchor": "p6h7"
+    },
+    {
+     "number": "6.8",
+     "title": "Politics: the ten landmines",
+     "anchor": "p6h8"
+    },
+    {
+     "number": "6.9",
+     "title": "When you're ignored, tested, or scolded",
+     "anchor": "p6h9"
+    },
+    {
+     "number": "6.10",
+     "title": "The daily 10-minute ritual (this is what builds the connection)",
+     "anchor": "p6h10"
+    }
+   ]
+  },
+  {
+   "part_label": "Part VII",
+   "part_title": "Official numbers you can quote (FY 2026-27)",
+   "description": "BERC tariff sheet and subsidy, SBPDCL's loss and revenue trajectory, RDSS and smart metering, state peak demand — each with its source and its verification status.",
+   "items": [
+    {
+     "number": "7.1",
+     "title": "How to use these numbers without getting caught out",
+     "anchor": "p7h1"
+    },
+    {
+     "number": "7.2",
+     "title": "Tariff sheet, FY 2026-27 (BERC, 18 March 2026)",
+     "anchor": "p7h2"
+    },
+    {
+     "number": "7.3",
+     "title": "The subsidy that decides most Buxar bills",
+     "anchor": "p7h3"
+    },
+    {
+     "number": "7.4",
+     "title": "SBPDCL's own performance — the numbers that impress",
+     "anchor": "p7h4"
+    },
+    {
+     "number": "7.5",
+     "title": "RDSS and smart metering — why every desk you visit is changing",
+     "anchor": "p7h5"
+    },
+    {
+     "number": "7.6",
+     "title": "State-level numbers for your introduction chapter",
+     "anchor": "p7h6"
+    },
+    {
+     "number": "7.7",
+     "title": "Where each number belongs in your report",
+     "anchor": "p7h7"
+    },
+    {
+     "number": "7.8",
+     "title": "Sources and what to re-confirm",
+     "anchor": "p7h8"
+    }
+   ]
+  },
+  {
+   "part_label": "Appendices",
+   "part_title": "Question index, final checklist, sources",
+   "description": "Who answers which number, the pre-submission checklist, and an honest record of what is confirmed and what is not.",
+   "items": [
+    {
+     "number": "",
+     "title": "A1 — Question index by person",
+     "anchor": "a1"
+    },
+    {
+     "number": "",
+     "title": "A2 — Before you submit",
+     "anchor": "a2"
+    },
+    {
+     "number": "",
+     "title": "A3 — Sources and what is verified",
+     "anchor": "a3"
+    }
+   ]
+  }
+ ],
  "sites": [
   {
    "site": "**1 · AEE, D/S** Distribution Sub-division + 33/11 kV substation",
@@ -220,7 +537,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "You have five sites and one visit to each. That single constraint decides how this book is organised: Part I tells you what the place _is_, Part II gives you the daily method, Part III is the capture checklist for the day of the visit, Part IV tells you _which person_ to ask, Part V tells you what you may and may not do, and Part VI keeps you welcome in the office. Appendices close the loop at report time."
+     "text": "You have five sites and one visit to each. That single constraint decides how this book is organised: Part I tells you what the place _is_, Part II gives you the daily method, Part III is the capture checklist for the day of the visit, Part IV tells you _which person_ to ask, Part V tells you what you may and may not do, Part VI keeps you welcome in the office, and Part VII gives you the official tariff, subsidy and loss numbers you can quote. Appendices close the loop at report time."
     },
     {
      "type": "heading",
@@ -265,7 +582,7 @@
     },
     {
      "type": "paragraph",
-     "text": "**Part II §8** (report skeleton, viva traps) + **Appendix A2** checklist + **Part VI §7** closing lines and the thank-you note."
+     "text": "**Part VII** for the official numbers + **Part II §8** (report skeleton, viva traps) + **Appendix A2** checklist + **Part VI §7** closing lines and the thank-you note."
     },
     {
      "type": "heading",
@@ -327,10 +644,6 @@
        ]
       }
      ]
-    },
-    {
-     "type": "paragraph",
-     "text": "==================== AT A GLANCE ===================="
     }
    ]
   },
@@ -389,10 +702,6 @@
     {
      "type": "paragraph",
      "text": "One visit per site means one rule: **chase what disappears when you leave** — registers and numbers first, physical observation next, formats third, theory last."
-    },
-    {
-     "type": "paragraph",
-     "text": "==================== DAY CARDS ===================="
     }
    ]
   },
@@ -730,10 +1039,6 @@
        "style": "note"
       }
      ]
-    },
-    {
-     "type": "paragraph",
-     "text": "==================== CONTENTS ===================="
     }
    ]
   },
@@ -852,7 +1157,15 @@
         },
         {
          "type": "paragraph",
+         "text": "the staff names in the government asset-declaration records are from declared years (2020). Officers get transferred constantly in BSPHCL. Use the table above to know"
+        },
+        {
+         "type": "paragraph",
          "text": "which designations exist and who to ask for"
+        },
+        {
+         "type": "paragraph",
+         "text": "— never to say \"sir, you are Mr. X\". Ask at the counter: \"Which AEE handles Buxar Town now?\""
         }
        ]
       }
@@ -988,6 +1301,10 @@
           {
            "type": "paragraph",
            "text": "The single most valuable thing in your whole training:"
+          },
+          {
+           "type": "paragraph",
+           "text": "a photograph of the feeder-wise energy accounting sheet. It converts your report from description into analysis — \"these feeders lose X%, and the cause is commercial, not technical\" — which no other student will have."
           }
          ]
         },
@@ -1332,6 +1649,17 @@
     "5 desks · 4 weeks"
    ],
    "sections": [
+    {
+     "id": "lead",
+     "number": "",
+     "title": "Introduction (before the first section)",
+     "blocks": [
+      {
+       "type": "paragraph",
+       "text": "**How to use this:** Section 1–2 tonight (you can read them in 20 minutes). Section 3 is your daily companion — open the desk you are sitting at. Sections 4–8 are for the last week, when you write the report."
+      }
+     ]
+    },
     {
      "id": "p2h1",
      "number": "2.1",
@@ -1683,7 +2011,15 @@
           },
           {
            "type": "paragraph",
+           "text": "the"
+          },
+          {
+           "type": "paragraph",
            "text": "feeder-wise energy accounting sheet"
+          },
+          {
+           "type": "paragraph",
+           "text": "— input units, billed units, loss % for each feeder. One photograph of that sheet and you can write the strongest chapter of your report: which feeders lose the most, and whether the cause is technical or commercial."
           }
          ]
         },
@@ -1854,6 +2190,10 @@
         {
          "type": "paragraph",
          "text": "Safety, non-negotiable:"
+        },
+        {
+         "type": "paragraph",
+         "text": "stay behind the lineman, never enter a fenced bay or climb a pole/DT platform, never touch a meter, cable end or panel, wear closed shoes, and during any switching/shutdown operation stand back and stay silent — ask after the operation is over. In a live 11 kV yard, one step in the wrong direction is all it takes."
         }
        ]
       }
@@ -2116,7 +2456,16 @@
        "type": "callout",
        "kind": "warning",
        "title": "",
-       "blocks": []
+       "blocks": [
+        {
+         "type": "paragraph",
+         "text": "Carry 3 copies of your college letter and 4 passport photos — offices ask twice."
+        },
+        {
+         "type": "paragraph",
+         "text": "Get one JEE's and one operator's phone number on day 1. Those two numbers are your real training programme."
+        }
+       ]
       },
       {
        "type": "paragraph",
@@ -2174,7 +2523,15 @@
         },
         {
          "type": "paragraph",
+         "text": "(1)"
+        },
+        {
+         "type": "paragraph",
          "text": "Photograph everything you're allowed to"
+        },
+        {
+         "type": "paragraph",
+         "text": "— formats, registers, nameplates, SLDs, screens — because you cannot return. (2)"
         },
         {
          "type": "paragraph",
@@ -2182,7 +2539,15 @@
         },
         {
          "type": "paragraph",
+         "text": "you can call for follow-up doubts. (3)"
+        },
+        {
+         "type": "paragraph",
          "text": "Never leave without the name of one document"
+        },
+        {
+         "type": "paragraph",
+         "text": "they will let you see or copy — a register, a report, a format."
         }
        ]
       },
@@ -2209,12 +2574,12 @@
         {
          "type": "paragraph",
          "text": "Safety in one line:"
+        },
+        {
+         "type": "paragraph",
+         "text": "stay behind the lineman, never enter a fenced bay, never touch a panel, meter, cable end or DT, and during any switching operation stand back and stay silent. Ask your question after it's over."
         }
        ]
-      },
-      {
-       "type": "paragraph",
-       "text": "================= SITE 1 ================="
       },
       {
        "type": "card",
@@ -2316,6 +2681,10 @@
           {
            "type": "paragraph",
            "text": "If you get only 20 minutes with the AEE, ask these three:"
+          },
+          {
+           "type": "paragraph",
+           "text": "(1) How many 11 kV feeders and DTRs does this sub-division have, and which feeders are worst? (2) What is our AT&C loss and the biggest cause? (3) Which two works are running under RDSS right now?"
           }
          ]
         },
@@ -2340,10 +2709,6 @@
          "text": "**After this visit you must be able to explain:** the path from 33 kV incoming to a consumer's meter, and why each device sits where it does."
         }
        ]
-      },
-      {
-       "type": "paragraph",
-       "text": "================= SITE 2 ================="
       },
       {
        "type": "card",
@@ -2441,6 +2806,10 @@
           {
            "type": "paragraph",
            "text": "If you get only 20 minutes:"
+          },
+          {
+           "type": "paragraph",
+           "text": "(1) How many consumers does Buxar Town have, category-wise? (2) Which DT/feeder is overloaded and what's the plan? (3) On the 12-hour DT replacement rule — what's the actual average here?"
           }
          ]
         },
@@ -2464,10 +2833,6 @@
          "text": "**After this visit you must be able to explain:** why urban distribution is designed differently from rural, and where the town's technical weak point is."
         }
        ]
-      },
-      {
-       "type": "paragraph",
-       "text": "================= SITE 3 ================="
       },
       {
        "type": "card",
@@ -2574,6 +2939,10 @@
           {
            "type": "paragraph",
            "text": "If you get only 20 minutes:"
+          },
+          {
+           "type": "paragraph",
+           "text": "(1) Show me the feeder-wise energy accounting sheet. (2) What is our AT&C loss and which feeder is worst? (3) How is agricultural consumption billed here — metered or assessed?"
           }
          ]
         },
@@ -2597,10 +2966,6 @@
          "text": "**After this visit you must be able to explain:** how one unit of electricity becomes a rupee, and which part of the loss in this division is technical vs commercial."
         }
        ]
-      },
-      {
-       "type": "paragraph",
-       "text": "================= SITE 4 ================="
       },
       {
        "type": "card",
@@ -2688,6 +3053,10 @@
           {
            "type": "paragraph",
            "text": "If you get only 20 minutes:"
+          },
+          {
+           "type": "paragraph",
+           "text": "(1) Which software runs billing and where is the server? (2) Show me one monthly report. (3) How many smart meters are in this division, and who reads their data?"
           }
          ]
         },
@@ -2711,10 +3080,6 @@
          "text": "**After this visit you must be able to explain:** how a meter reading becomes a management decision, and where the electronics/comms sits in that chain."
         }
        ]
-      },
-      {
-       "type": "paragraph",
-       "text": "================= SITE 5 ================="
       },
       {
        "type": "card",
@@ -2824,6 +3189,10 @@
           {
            "type": "paragraph",
            "text": "If you get only 20 minutes:"
+          },
+          {
+           "type": "paragraph",
+           "text": "(1) How many DTRs came in and how many were repaired last month? (2) Cause-wise, what kills transformers in this division? (3) Show me an IR test and tell me the value you accept."
           }
          ]
         },
@@ -2923,11 +3292,23 @@
         },
         {
          "type": "paragraph",
+         "text": "(1) Photograph only with permission — never a consumer's bill or personal data. (2) Write down what you were"
+        },
+        {
+         "type": "paragraph",
          "text": "told"
         },
         {
          "type": "paragraph",
+         "text": "separately from what you"
+        },
+        {
+         "type": "paragraph",
          "text": "verified"
+        },
+        {
+         "type": "paragraph",
+         "text": "; in a viva, \"the AEE told me the loss is about 20%, I could not verify it from the sheet\" is a much stronger answer than a confident wrong number."
         }
        ]
       },
@@ -3077,6 +3458,10 @@
         {
          "type": "paragraph",
          "text": "Never"
+        },
+        {
+         "type": "paragraph",
+         "text": "ask a lineman about billing software, or a clerk about relay settings. If a person says \"yeh mera kaam nahi hai\", that is useful information — note it and ask \"to iske liye kisko milna chahiye?\" Whoever they name is your next stop."
         }
        ]
       }
@@ -3792,7 +4177,15 @@
         },
         {
          "type": "paragraph",
+         "text": "don't photograph a consumer's bill or personal data; don't ask a question during a switching or shutdown operation; don't argue with an answer you think is wrong — write it down, verify it at the next site, and say so in the report:"
+        },
+        {
+         "type": "paragraph",
          "text": "\"told by X, differed from what Y said.\""
+        },
+        {
+         "type": "paragraph",
+         "text": "That line shows real fieldwork."
         }
        ]
       },
@@ -4916,8 +5309,672 @@
      ]
     }
    ]
+  },
+  {
+   "id": "part7",
+   "label": "Part VII",
+   "kicker": "Data pack · official numbers · FY 2026-27",
+   "title": "Official numbers you can quote in your report and viva",
+   "intro": "Tariff, subsidy, loss trajectory, smart metering and state demand — taken from BERC's FY 2026-27 order, SBPDCL's filings and the Energy Department. Every number carries its source and date, and a note on what to re-confirm in Buxar before you print it.",
+   "tags": [
+    "BERC order: 18 Mar 2026, effective 1 Apr 2026",
+    "Current tariff year: FY 2026-27",
+    "Quotable with source + date"
+   ],
+   "sections": [
+    {
+     "id": "p7h1",
+     "number": "7.1",
+     "title": "How to use these numbers without getting caught out",
+     "blocks": [
+      {
+       "type": "callout",
+       "kind": "warning",
+       "title": "",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "text": "The rule for every figure in this part:"
+        },
+        {
+         "type": "paragraph",
+         "text": "write it as"
+        },
+        {
+         "type": "paragraph",
+         "text": "\"as per BERC Tariff Order FY 2026-27 (18 March 2026)\""
+        },
+        {
+         "type": "paragraph",
+         "text": "or"
+        },
+        {
+         "type": "paragraph",
+         "text": "\"as per SBPDCL/Energy Department data (date)\""
+        },
+        {
+         "type": "paragraph",
+         "text": "— never as your own finding. Then add one line of local colour from the division:"
+        },
+        {
+         "type": "paragraph",
+         "text": "\"the Buxar division's own feeder data, however, showed ___.\""
+        },
+        {
+         "type": "paragraph",
+         "text": "That combination — a published number plus a local observation — is what earns marks. A published number alone looks copied; a local number alone looks unverifiable; together they look like fieldwork."
+        }
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "context",
+       "title": "What is a \"category\", and why the viva examiner will ask",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "text": "Bihar's tariff is set per consumer category (domestic rural DS-I, domestic urban DS-II, Kutir Jyoti, non-domestic NDS-I/II, low-tension industrial LTIS, agriculture IAS, street light SS, HT categories). The category decides the energy charge, the fixed/demand charge, and which subsidy applies. So when the revenue desk says \"this feeder is agricultural\", they are telling you the tariff and subsidy that apply to every consumer on it — that is the link between the wire and the rupee."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7h2",
+     "number": "7.2",
+     "title": "Tariff sheet, FY 2026-27 (BERC, 18 March 2026)",
+     "blocks": [
+      {
+       "type": "paragraph",
+       "text": "Applicable from **1 April 2026 to 31 March 2027**; common order for both NBPDCL and SBPDCL, and **without** government subsidy. There was **no tariff hike** — the discoms' proposal of a 35 paise/unit increase across categories was rejected."
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Category",
+        "Energy charge",
+        "Fixed / demand charge",
+        "Note"
+       ],
+       "rows": [
+        [
+         "**Kutir Jyoti** (low-income domestic)",
+         "₹7.42 / unit",
+         "₹20 / connection / month",
+         "Flat rate, all units"
+        ],
+        [
+         "**DS-I** — domestic rural",
+         "₹7.42 / unit",
+         "₹40 / kW / month",
+         "Flat rate"
+        ],
+        [
+         "**DS-II** — domestic urban",
+         "₹7.42 / unit",
+         "₹80 / kW / month",
+         "**Slabs merged this year**: the old ₹8.95 slab above 100 units is gone — an effective cut of ₹1.53/unit before subsidy"
+        ],
+        [
+         "**DS-III** — optional domestic",
+         "₹9.03 / unit",
+         "₹80 / kW / month",
+         "Optional demand-based variant"
+        ],
+        [
+         "**NDS-I** — non-domestic rural",
+         "₹7.79 / kVAh",
+         "₹60 / kVA / month",
+         "Slabs merged; ₹0.42/unit effective cut"
+        ],
+        [
+         "**NDS-II** — up to 0.5 kW",
+         "₹7.73 / unit",
+         "**₹150** / connection / month",
+         "Fixed charge cut from ₹200 this year"
+        ],
+        [
+         "**NDS-II** — above 0.5 kW to 70 kW",
+         "₹7.73 / kVAh",
+         "₹300 / kVA / month",
+         "Slabs merged; ₹1.20/unit effective cut"
+        ],
+        [
+         "**LTIS-I** — LT industrial rural",
+         "as per schedule",
+         "**₹278** / kVA / month",
+         "Reduced from ₹288"
+        ],
+        [
+         "**LTIS-II** — LT industrial urban",
+         "as per schedule",
+         "**₹350** / kVA / month",
+         "Reduced from ₹360"
+        ],
+        [
+         "**Agriculture (IAS-I)**",
+         "₹6.74 / unit [VERIFY]",
+         "as per schedule",
+         "Heavily subsidised by the state — see next section. Mushroom farming (excluding processing) added to this category in FY 2026-27"
+        ]
+       ]
+      },
+      {
+       "type": "heading",
+       "level": 3,
+       "text": "Three new things this tariff year — say these in your viva"
+      },
+      {
+       "type": "list",
+       "ordered": true,
+       "items": [
+        "**ToD (Time-of-Day) tariff made mandatory** from 1 April 2026 for all non-agricultural consumers with contract demand above 10 kW, and for **all smart-meter consumers** regardless of load. Reported slot structure: off-peak 09:00–17:00 (≈20% cheaper), normal 23:00–09:00, peak 17:00–23:00 (≈10% costlier) [VERIFY] — confirm the exact multipliers from the tariff schedule book at the IT/revenue desk.",
+        "**Green tariff** — an optional ₹0.68/kWh premium over your category tariff for renewable energy.",
+        "**Slab mergers** — DS-II, NDS-I and NDS-II each collapsed from two slabs into one at the lower rate. The order says this benefits roughly 27 lakh consumers per discom."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "note",
+       "title": "Wheeling charges, FY 2026-27 (a good \"depth\" number)",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "text": "33 kV: **53 paise/kWh** for SBPDCL (52 for NBPDCL). 11 kV: **57 paise/kWh** for SBPDCL (53 for NBPDCL). Use this when an officer says a consumer is an \"11 kV supply\" — it changes both the wheeling charge and the tariff category."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7h3",
+     "number": "7.3",
+     "title": "The subsidy that decides most Buxar bills",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Item",
+        "What it is"
+       ],
+       "rows": [
+        [
+         "Scheme name",
+         "**Mukhyamantri Vidyut Upbhokta Sahayata Yojana** — first **125 units per month free** for domestic consumers, in force from 1 August 2025 (Cabinet approval 18 July 2025)"
+        ],
+        [
+         "What \"free\" covers",
+         "Energy charge, fixed charge _and_ electricity duty on those 125 units — so a household at or below 125 units pays effectively **zero**"
+        ],
+        [
+         "Above 125 units",
+         "Only the units above 125 are charged, at the subsidised rate, plus the fixed charge, duty and FPPA. Free units are pro-rated for billing periods other than 30 days (125 × days ÷ 30)"
+        ],
+        [
+         "Coverage",
+         "~1.86 crore domestic consumers statewide were covered at announcement; about **1.92 crore households** reported as benefiting by December 2026"
+        ],
+        [
+         "Fiscal size",
+         "Subsidy allocation of about **₹19,792 crore** for 2025-26 (up from ~₹15,995 crore the previous year)"
+        ],
+        [
+         "Not covered",
+         "Commercial, industrial and other non-domestic consumers"
+        ],
+        [
+         "December 2026 development",
+         "A statewide **voluntary surrender campaign** — consumers can give up the 125-unit benefit through the Suvidha Bihar app or the discom websites"
+        ]
+       ]
+      },
+      {
+       "type": "heading",
+       "level": 3,
+       "text": "Per-unit subsidy (what a consumer actually pays above 125 units)"
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Category",
+        "BERC rate",
+        "State subsidy",
+        "Consumer pays",
+        "Fixed charge"
+       ],
+       "rows": [
+        [
+         "Kutir Jyoti",
+         "₹7.42",
+         "₹5.45",
+         "**₹1.97** / unit",
+         "₹20 per connection"
+        ],
+        [
+         "DS-I rural",
+         "₹7.42",
+         "₹4.97",
+         "**₹2.45** / unit",
+         "₹40 per kW"
+        ],
+        [
+         "DS-II urban",
+         "₹7.42",
+         "₹3.30",
+         "**₹4.12** / unit",
+         "₹80 per kW"
+        ],
+        [
+         "Agriculture",
+         "≈₹6.74",
+         "≈₹6.19",
+         "**≈₹0.55** / unit",
+         "as per schedule"
+        ]
+       ]
+      },
+      {
+       "type": "paragraph",
+       "text": "Rates as reported for FY 2026-27 (BERC order of 18 Mar 2026 plus the Government of Bihar subsidy table); the agriculture figure is from the Energy Minister's August 2025 statement. Ask the revenue desk for the exact subsidy line as printed on a Buxar bill — that is the version you can defend."
+      },
+      {
+       "type": "callout",
+       "kind": "positive",
+       "title": "",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "text": "Why this matters at your desks:"
+        },
+        {
+         "type": "paragraph",
+         "text": "at the"
+        },
+        {
+         "type": "paragraph",
+         "text": "revenue"
+        },
+        {
+         "type": "paragraph",
+         "text": "desk, the 125-unit subsidy is the single biggest reason a domestic bill can read zero, and it changes collection patterns and complaint types. At the"
+        },
+        {
+         "type": "paragraph",
+         "text": "Buxar Town"
+        },
+        {
+         "type": "paragraph",
+         "text": "desk, ToD plus smart meters means the town's bills are now time-sensitive. And \"why is my bill so high?\" complaints, which you will hear at the complaint desk, are usually a consumer crossing 125 units and meeting the fixed charge for the first time."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7h4",
+     "number": "7.4",
+     "title": "SBPDCL's own performance — the numbers that impress",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Indicator",
+        "Then",
+        "Now",
+        "Source"
+       ],
+       "rows": [
+        [
+         "**AT&C loss**",
+         "37.02% (FY 2020-21)",
+         "**15.39%** (FY 2025-26)",
+         "Energy Dept data via CNBC-TV18, Jul 2026"
+        ],
+        [
+         "Billing efficiency",
+         "73.81% (FY21)",
+         "**84.61%** (FY26)",
+         "Same"
+        ],
+        [
+         "Collection efficiency",
+         "85.33% (FY21)",
+         "**≈100%** (FY26)",
+         "Same"
+        ],
+        [
+         "Revenue",
+         "₹5,417 crore (FY21)",
+         "**₹10,169 crore** (FY26)",
+         "Same"
+        ],
+        [
+         "Theft / unauthorised cases",
+         "—",
+         "**21,873 cases, ₹40.32 crore recovered** (FY26)",
+         "Same"
+        ],
+        [
+         "Smart meters installed (SBPDCL)",
+         "—",
+         "**30.60 lakh**, ≈50% of its consumer base (1 Jul 2026)",
+         "Dept of Energy, Govt of Bihar"
+        ],
+        [
+         "Consumers (state, both discoms)",
+         "2.02 crore (31 Mar 2024)",
+         "projected **2.19 crore** (FY 2026-27)",
+         "BERC tariff documents"
+        ],
+        [
+         "Energy sold (state)",
+         "38,332.59 MU (FY 2023-24)",
+         "projected 39,287.77 MU (FY 2026-27)",
+         "BERC tariff documents"
+        ],
+        [
+         "SBPDCL net ARR (FY 2026-27)",
+         "—",
+         "**₹18,908.97 crore**, with a revenue surplus of ₹1,931.35 crore",
+         "BERC order, 18 Mar 2026 (as reported)"
+        ],
+        [
+         "Average power purchase cost",
+         "—",
+         "**₹5.43/kWh** including transmission (FY 2025-26)",
+         "BERC press release, FY 2025-26"
+        ],
+        [
+         "Average cost of supply (ACS)",
+         "—",
+         "**₹9.30/kWh** (FY 2025-26)",
+         "Same"
+        ],
+        [
+         "Distribution loss trajectory (BERC-fixed)",
+         "16.68% (FY 2025-26)",
+         "**15.91%** (FY 2026-27), 15.18% (FY 2027-28)",
+         "BERC press release / order"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "note",
+       "title": "The comparison that makes a viva answer excellent",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "text": "SBPDCL's AT&C loss is about **15.4%** — but the BERC _distribution_ loss trajectory for this year is **15.91%**. Those are different measures (distribution loss is technical + unaccounted; AT&C also folds in collection). If an examiner asks \"what is your division's loss?\", the strong answer is: _\"the company-level AT&C is about 15.4% for FY26 and the regulator's distribution-loss trajectory for FY 2026-27 is 15.91%; the Buxar division's own figure I recorded from the energy accounting sheet on ___ was ___.\"_"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7h5",
+     "number": "7.5",
+     "title": "RDSS and smart metering — why every desk you visit is changing",
+     "blocks": [
+      {
+       "type": "paragraph",
+       "text": "RDSS (Revamped Distribution Sector Scheme) is the central scheme paying for loss reduction, feeder separation, system metering and prepaid smart meters. Its targets: bring AT&C loss to a 12–15% band and close the ACS–ARR gap. National outlay ≈ ₹3.03 lakh crore, with about ₹97,631 crore of central budgetary support."
+      },
+      {
+       "type": "table",
+       "headers": [
+        "Item",
+        "Number",
+        "Source / date"
+       ],
+       "rows": [
+        [
+         "SBPDCL's RDSS action plan and loss-reduction DPR approved",
+         "28 April 2022 (Monitoring Committee)",
+         "SBPDCL filing to BERC"
+        ],
+        [
+         "SBPDCL AT&C trajectory committed under RDSS",
+         "35% (FY22) → 31% (FY23) → 25% (FY24) → **20% (FY25)**",
+         "SBPDCL filing — note actual FY26 is better at 15.39%"
+        ],
+        [
+         "RDSS closing date",
+         "Originally 31 Mar 2025-26; **extended to 31 March 2028**",
+         "Ministry of Power"
+        ],
+        [
+         "Smart meters, Bihar",
+         "**91.71 lakh** as on 1 Jul 2026 — SBPDCL 30.60 lakh, NBPDCL 61.11 lakh; ≈53.6% of consumers covered",
+         "Dept of Energy, Govt of Bihar"
+        ],
+        [
+         "Bihar's share of India's prepaid smart meters",
+         "≈**70%**; ≈30% of all smart meters nationally",
+         "Energy Secretary, CII IECE, Aug 2026"
+        ],
+        [
+         "State smart-metering project size",
+         "≈**₹16,900 crore** over five years",
+         "Reported, Jul 2026"
+        ],
+        [
+         "DT (distribution transformer) meters in Bihar",
+         "≈**2 lakh** — real-time transformer loading and predictive maintenance",
+         "Energy Secretary, Aug 2026"
+        ],
+        [
+         "Data generated by smart meters",
+         "≈**10 billion data points** used for demand forecasting",
+         "Same"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "positive",
+       "title": "",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "text": "What to look for in Buxar because of this:"
+        },
+        {
+         "type": "paragraph",
+         "text": "(1) at the"
+        },
+        {
+         "type": "paragraph",
+         "text": "IT desk"
+        },
+        {
+         "type": "paragraph",
+         "text": "— which head-end system, how many smart meters are live in the division, who acts on tamper alerts; (2) at the"
+        },
+        {
+         "type": "paragraph",
+         "text": "D/S desk"
+        },
+        {
+         "type": "paragraph",
+         "text": "— DT meters: are your division's transformers metered, and can the JEE see loading data? (3) at the"
+        },
+        {
+         "type": "paragraph",
+         "text": "revenue desk"
+        },
+        {
+         "type": "paragraph",
+         "text": "— prepaid vs postpaid split, and how the 125-unit subsidy is posted for a prepaid connection; (4) at the"
+        },
+        {
+         "type": "paragraph",
+         "text": "TRW"
+        },
+        {
+         "type": "paragraph",
+         "text": "— whether DT-level data is being used to catch overload before a failure."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7h6",
+     "number": "7.6",
+     "title": "State-level numbers for your introduction chapter",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Fact",
+        "Number",
+        "Source / date"
+       ],
+       "rows": [
+        [
+         "Bihar's all-time peak demand met",
+         "**8,838 MW** at 20:42 on 15 June 2026 (previous high 8,752 MW in July 2025; 8,818 MW in May 2026)",
+         "BSPHCL / State Load Despatch Centre"
+        ],
+        [
+         "Consumers in Bihar",
+         "≈**2.02 crore** as on 31 Mar 2024; ~2.22 crore reported in March 2026",
+         "BERC tariff documents / press"
+        ],
+        [
+         "Distribution utilities' rating (MoP integrated rating)",
+         "NBPDCL **13th** of 54, SBPDCL **20th**",
+         "Business Standard, Feb 2026"
+        ],
+        [
+         "Renewable purchase obligation targets",
+         "33.01% (FY26), 35.95% (FY27), **38.81%** (FY28) of energy sales",
+         "BERC press release"
+        ],
+        [
+         "National AT&C loss, FY 2024-25",
+         "≈15.0–15.4% (Bihar is now close to the national average)",
+         "Ministry of Power / PFC rating"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7h7",
+     "number": "7.7",
+     "title": "Where each number belongs in your report",
+     "blocks": [
+      {
+       "type": "table",
+       "headers": [
+        "Number",
+        "Chapter it belongs to",
+        "Desk where you add the local version"
+       ],
+       "rows": [
+        [
+         "Tariff sheet and categories",
+         "Metering & commercial chapter",
+         "Revenue"
+        ],
+        [
+         "125-unit subsidy + per-unit subsidy table",
+         "Commercial chapter / billing",
+         "Revenue, Buxar Town"
+        ],
+        [
+         "ToD and green tariff",
+         "Metering / smart metering chapter",
+         "IT Manager"
+        ],
+        [
+         "AT&C 37.02% → 15.39%, ARR, ACS vs power purchase cost",
+         "Losses & RDSS chapter",
+         "Revenue (energy accounting sheet)"
+        ],
+        [
+         "RDSS DPR + trajectory, smart meter counts, DT meters",
+         "Losses & RDSS chapter",
+         "IT Manager, D/S"
+        ],
+        [
+         "Peak demand 8,838 MW, consumer base, ratings",
+         "Introduction / SBPDCL profile",
+         "—"
+        ],
+        [
+         "Theft cases and recovery",
+         "Commercial chapter",
+         "Revenue / vigilance"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p7h8",
+     "number": "7.8",
+     "title": "Sources and what to re-confirm",
+     "blocks": [
+      {
+       "type": "heading",
+       "level": 4,
+       "text": "Primary documents to read yourself"
+      },
+      {
+       "type": "list",
+       "ordered": false,
+       "items": [
+        "**BERC Tariff Order and Tariff Chart, FY 2026-27** (Case Nos. 50/2025 & 51/2025, dated 18 March 2026) — on berc.co.in; the tariff schedule is also hosted on sbpdcl.co.in. This is the only document that settles any tariff argument.",
+        "**BERC press release for FY 2025-26** — source for ACS ₹9.30/kWh, power purchase cost ₹5.43/kWh, loss trajectories and RPO targets.",
+        "**SBPDCL Business Plan / ARR filing** to BERC — circles, divisions, sub-divisions, consumer base, RDSS DPR approval and the committed AT&C trajectory.",
+        "**BSPTCL grid capacity lists** — the 132/33 kV grid substations feeding Buxar and Dumraon."
+       ]
+      },
+      {
+       "type": "heading",
+       "level": 4,
+       "text": "Flagged for verification before printing"
+      },
+      {
+       "type": "list",
+       "ordered": false,
+       "items": [
+        "**ToD slot percentages** (20% discount 09:00–17:00, 10% premium 17:00–23:00) come from secondary reporting — confirm from the tariff schedule book.",
+        "**Agriculture rate ₹6.74 with ₹6.19 subsidy** is from the Energy Minister's August 2025 statement; check the current schedule.",
+        "**Revenue surplus figures** differ between reports (₹1,931.35 crore vs ₹2,405.14 crore). Quote the ARR (₹18,908.97 crore) and say \"revenue surplus as per the order\" without pinning the exact crore figure unless you have read the order.",
+        "**Rebates and penalties** (1.5% prompt-payment rebate, 1% online rebate, 1.5%/month DPDS, ₹0.25/unit prepaid discount) are from secondary summaries — verify on a real Buxar bill.",
+        "Every **Buxar division** figure — consumers, loss %, feeder names, DTR failures — must come from the division's own records with the date you collected them."
+       ]
+      },
+      {
+       "type": "callout",
+       "kind": "warning",
+       "title": "",
+       "blocks": [
+        {
+         "type": "paragraph",
+         "text": "The honest sentence that protects you in a viva:"
+        },
+        {
+         "type": "paragraph",
+         "text": "\"The company-level figure from the BERC order is ___. I could not get the division-level equivalent, because the energy accounting sheet for that month had not been closed — I was told to come back after the 5th.\" Nobody penalises that answer. They penalise a made-up number."
+        }
+       ]
+      },
+      {
+       "type": "footer",
+       "text": "Data pack compiled 24 December 2026 for the Buxar SBPDCL training handbook. Figures are for FY 2026-27 (tariff effective 1 April 2026) unless stated. Sources: BERC Tariff Order FY 2026-27 (18 March 2026) and its tariff chart; BERC press release FY 2025-26; SBPDCL Business Plan/ARR filing to BERC; BSPTCL grid capacity lists; Department of Energy, Government of Bihar data on smart metering and AT&C losses (reported July 2026); BSPHCL/SLDC peak-demand record (15 June 2026); Government of Bihar subsidy scheme announcements (July 2025) and the December 2026 surrender campaign. Items tagged verify are from secondary reporting and must be checked against the official schedule."
+      }
+     ]
+    }
+   ]
   }
  ],
+ "appendices_intro": "Three things that only matter at the end: who answers which numbered question, the checklist you run before you submit, and an honest record of which facts in this handbook are confirmed and which are not.",
+ "appendices_title": "Question index, final checklist, and sources",
  "appendices": [
   {
    "id": "a1",
@@ -5148,7 +6205,7 @@
     },
     {
      "type": "footer",
-     "text": "**Colophon.** Compiled on 24 December 2026 for a B.Tech (EE/EC) four-week vocational training at the Electric Supply Division, Buxar, South Bihar Power Distribution Company Limited — a subsidiary of Bihar State Power Holding Company Limited. Parts I–VI reproduce the six working documents in full, with unified numbering, colour coding and cross-references; the day cards, the four-week map and the appendices are new to this edition. Technical content follows standard Indian distribution practice; every division-specific figure is deliberately blank for collection from office records. ↑ Back to contents"
+     "text": "**Colophon.** Compiled on 24 December 2026 for a B.Tech (EE/EC) four-week vocational training at the Electric Supply Division, Buxar, South Bihar Power Distribution Company Limited — a subsidiary of Bihar State Power Holding Company Limited. Parts I–VI reproduce the six working documents in full, with unified numbering, colour coding and cross-references; the day cards, the four-week map, Part VII (the official FY 2026-27 data pack) and the appendices are new to this edition. Technical content follows standard Indian distribution practice; every division-specific figure is deliberately blank for collection from office records. ↑ Back to contents"
     }
    ]
   }
@@ -5941,12 +6998,375 @@
    "All division figures — consumer counts, AT&C loss, DTR failures, repair targets. Only from office records, with the date you collected them."
   ]
  },
+ "official_data": [
+  {
+   "section": "7.2 Tariff sheet, FY 2026-27 (BERC, 18 March 2026)",
+   "headers": [
+    "Category",
+    "Energy charge",
+    "Fixed / demand charge",
+    "Note"
+   ],
+   "rows": [
+    [
+     "**Kutir Jyoti** (low-income domestic)",
+     "₹7.42 / unit",
+     "₹20 / connection / month",
+     "Flat rate, all units"
+    ],
+    [
+     "**DS-I** — domestic rural",
+     "₹7.42 / unit",
+     "₹40 / kW / month",
+     "Flat rate"
+    ],
+    [
+     "**DS-II** — domestic urban",
+     "₹7.42 / unit",
+     "₹80 / kW / month",
+     "**Slabs merged this year**: the old ₹8.95 slab above 100 units is gone — an effective cut of ₹1.53/unit before subsidy"
+    ],
+    [
+     "**DS-III** — optional domestic",
+     "₹9.03 / unit",
+     "₹80 / kW / month",
+     "Optional demand-based variant"
+    ],
+    [
+     "**NDS-I** — non-domestic rural",
+     "₹7.79 / kVAh",
+     "₹60 / kVA / month",
+     "Slabs merged; ₹0.42/unit effective cut"
+    ],
+    [
+     "**NDS-II** — up to 0.5 kW",
+     "₹7.73 / unit",
+     "**₹150** / connection / month",
+     "Fixed charge cut from ₹200 this year"
+    ],
+    [
+     "**NDS-II** — above 0.5 kW to 70 kW",
+     "₹7.73 / kVAh",
+     "₹300 / kVA / month",
+     "Slabs merged; ₹1.20/unit effective cut"
+    ],
+    [
+     "**LTIS-I** — LT industrial rural",
+     "as per schedule",
+     "**₹278** / kVA / month",
+     "Reduced from ₹288"
+    ],
+    [
+     "**LTIS-II** — LT industrial urban",
+     "as per schedule",
+     "**₹350** / kVA / month",
+     "Reduced from ₹360"
+    ],
+    [
+     "**Agriculture (IAS-I)**",
+     "₹6.74 / unit [VERIFY]",
+     "as per schedule",
+     "Heavily subsidised by the state — see next section. Mushroom farming (excluding processing) added to this category in FY 2026-27"
+    ]
+   ]
+  },
+  {
+   "section": "7.3 The subsidy that decides most Buxar bills",
+   "headers": [
+    "Item",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Scheme name",
+     "**Mukhyamantri Vidyut Upbhokta Sahayata Yojana** — first **125 units per month free** for domestic consumers, in force from 1 August 2025 (Cabinet approval 18 July 2025)"
+    ],
+    [
+     "What \"free\" covers",
+     "Energy charge, fixed charge _and_ electricity duty on those 125 units — so a household at or below 125 units pays effectively **zero**"
+    ],
+    [
+     "Above 125 units",
+     "Only the units above 125 are charged, at the subsidised rate, plus the fixed charge, duty and FPPA. Free units are pro-rated for billing periods other than 30 days (125 × days ÷ 30)"
+    ],
+    [
+     "Coverage",
+     "~1.86 crore domestic consumers statewide were covered at announcement; about **1.92 crore households** reported as benefiting by December 2026"
+    ],
+    [
+     "Fiscal size",
+     "Subsidy allocation of about **₹19,792 crore** for 2025-26 (up from ~₹15,995 crore the previous year)"
+    ],
+    [
+     "Not covered",
+     "Commercial, industrial and other non-domestic consumers"
+    ],
+    [
+     "December 2026 development",
+     "A statewide **voluntary surrender campaign** — consumers can give up the 125-unit benefit through the Suvidha Bihar app or the discom websites"
+    ]
+   ]
+  },
+  {
+   "section": "7.3 The subsidy that decides most Buxar bills",
+   "headers": [
+    "Category",
+    "BERC rate",
+    "State subsidy",
+    "Consumer pays",
+    "Fixed charge"
+   ],
+   "rows": [
+    [
+     "Kutir Jyoti",
+     "₹7.42",
+     "₹5.45",
+     "**₹1.97** / unit",
+     "₹20 per connection"
+    ],
+    [
+     "DS-I rural",
+     "₹7.42",
+     "₹4.97",
+     "**₹2.45** / unit",
+     "₹40 per kW"
+    ],
+    [
+     "DS-II urban",
+     "₹7.42",
+     "₹3.30",
+     "**₹4.12** / unit",
+     "₹80 per kW"
+    ],
+    [
+     "Agriculture",
+     "≈₹6.74",
+     "≈₹6.19",
+     "**≈₹0.55** / unit",
+     "as per schedule"
+    ]
+   ]
+  },
+  {
+   "section": "7.4 SBPDCL's own performance — the numbers that impress",
+   "headers": [
+    "Indicator",
+    "Then",
+    "Now",
+    "Source"
+   ],
+   "rows": [
+    [
+     "**AT&C loss**",
+     "37.02% (FY 2020-21)",
+     "**15.39%** (FY 2025-26)",
+     "Energy Dept data via CNBC-TV18, Jul 2026"
+    ],
+    [
+     "Billing efficiency",
+     "73.81% (FY21)",
+     "**84.61%** (FY26)",
+     "Same"
+    ],
+    [
+     "Collection efficiency",
+     "85.33% (FY21)",
+     "**≈100%** (FY26)",
+     "Same"
+    ],
+    [
+     "Revenue",
+     "₹5,417 crore (FY21)",
+     "**₹10,169 crore** (FY26)",
+     "Same"
+    ],
+    [
+     "Theft / unauthorised cases",
+     "—",
+     "**21,873 cases, ₹40.32 crore recovered** (FY26)",
+     "Same"
+    ],
+    [
+     "Smart meters installed (SBPDCL)",
+     "—",
+     "**30.60 lakh**, ≈50% of its consumer base (1 Jul 2026)",
+     "Dept of Energy, Govt of Bihar"
+    ],
+    [
+     "Consumers (state, both discoms)",
+     "2.02 crore (31 Mar 2024)",
+     "projected **2.19 crore** (FY 2026-27)",
+     "BERC tariff documents"
+    ],
+    [
+     "Energy sold (state)",
+     "38,332.59 MU (FY 2023-24)",
+     "projected 39,287.77 MU (FY 2026-27)",
+     "BERC tariff documents"
+    ],
+    [
+     "SBPDCL net ARR (FY 2026-27)",
+     "—",
+     "**₹18,908.97 crore**, with a revenue surplus of ₹1,931.35 crore",
+     "BERC order, 18 Mar 2026 (as reported)"
+    ],
+    [
+     "Average power purchase cost",
+     "—",
+     "**₹5.43/kWh** including transmission (FY 2025-26)",
+     "BERC press release, FY 2025-26"
+    ],
+    [
+     "Average cost of supply (ACS)",
+     "—",
+     "**₹9.30/kWh** (FY 2025-26)",
+     "Same"
+    ],
+    [
+     "Distribution loss trajectory (BERC-fixed)",
+     "16.68% (FY 2025-26)",
+     "**15.91%** (FY 2026-27), 15.18% (FY 2027-28)",
+     "BERC press release / order"
+    ]
+   ]
+  },
+  {
+   "section": "7.5 RDSS and smart metering — why every desk you visit is changing",
+   "headers": [
+    "Item",
+    "Number",
+    "Source / date"
+   ],
+   "rows": [
+    [
+     "SBPDCL's RDSS action plan and loss-reduction DPR approved",
+     "28 April 2022 (Monitoring Committee)",
+     "SBPDCL filing to BERC"
+    ],
+    [
+     "SBPDCL AT&C trajectory committed under RDSS",
+     "35% (FY22) → 31% (FY23) → 25% (FY24) → **20% (FY25)**",
+     "SBPDCL filing — note actual FY26 is better at 15.39%"
+    ],
+    [
+     "RDSS closing date",
+     "Originally 31 Mar 2025-26; **extended to 31 March 2028**",
+     "Ministry of Power"
+    ],
+    [
+     "Smart meters, Bihar",
+     "**91.71 lakh** as on 1 Jul 2026 — SBPDCL 30.60 lakh, NBPDCL 61.11 lakh; ≈53.6% of consumers covered",
+     "Dept of Energy, Govt of Bihar"
+    ],
+    [
+     "Bihar's share of India's prepaid smart meters",
+     "≈**70%**; ≈30% of all smart meters nationally",
+     "Energy Secretary, CII IECE, Aug 2026"
+    ],
+    [
+     "State smart-metering project size",
+     "≈**₹16,900 crore** over five years",
+     "Reported, Jul 2026"
+    ],
+    [
+     "DT (distribution transformer) meters in Bihar",
+     "≈**2 lakh** — real-time transformer loading and predictive maintenance",
+     "Energy Secretary, Aug 2026"
+    ],
+    [
+     "Data generated by smart meters",
+     "≈**10 billion data points** used for demand forecasting",
+     "Same"
+    ]
+   ]
+  },
+  {
+   "section": "7.6 State-level numbers for your introduction chapter",
+   "headers": [
+    "Fact",
+    "Number",
+    "Source / date"
+   ],
+   "rows": [
+    [
+     "Bihar's all-time peak demand met",
+     "**8,838 MW** at 20:42 on 15 June 2026 (previous high 8,752 MW in July 2025; 8,818 MW in May 2026)",
+     "BSPHCL / State Load Despatch Centre"
+    ],
+    [
+     "Consumers in Bihar",
+     "≈**2.02 crore** as on 31 Mar 2024; ~2.22 crore reported in March 2026",
+     "BERC tariff documents / press"
+    ],
+    [
+     "Distribution utilities' rating (MoP integrated rating)",
+     "NBPDCL **13th** of 54, SBPDCL **20th**",
+     "Business Standard, Feb 2026"
+    ],
+    [
+     "Renewable purchase obligation targets",
+     "33.01% (FY26), 35.95% (FY27), **38.81%** (FY28) of energy sales",
+     "BERC press release"
+    ],
+    [
+     "National AT&C loss, FY 2024-25",
+     "≈15.0–15.4% (Bihar is now close to the national average)",
+     "Ministry of Power / PFC rating"
+    ]
+   ]
+  },
+  {
+   "section": "7.7 Where each number belongs in your report",
+   "headers": [
+    "Number",
+    "Chapter it belongs to",
+    "Desk where you add the local version"
+   ],
+   "rows": [
+    [
+     "Tariff sheet and categories",
+     "Metering & commercial chapter",
+     "Revenue"
+    ],
+    [
+     "125-unit subsidy + per-unit subsidy table",
+     "Commercial chapter / billing",
+     "Revenue, Buxar Town"
+    ],
+    [
+     "ToD and green tariff",
+     "Metering / smart metering chapter",
+     "IT Manager"
+    ],
+    [
+     "AT&C 37.02% → 15.39%, ARR, ACS vs power purchase cost",
+     "Losses & RDSS chapter",
+     "Revenue (energy accounting sheet)"
+    ],
+    [
+     "RDSS DPR + trajectory, smart meter counts, DT meters",
+     "Losses & RDSS chapter",
+     "IT Manager, D/S"
+    ],
+    [
+     "Peak demand 8,838 MW, consumer base, ratings",
+     "Introduction / SBPDCL profile",
+     "—"
+    ],
+    [
+     "Theft cases and recovery",
+     "Commercial chapter",
+     "Revenue / vigilance"
+    ]
+   ]
+  }
+ ],
  "how_to_use_this_json": {
   "purpose": "Machine-readable edition of the merged handbook; identical content to the PDF/HTML.",
   "blocks": "Sections contain an ordered array of blocks. Block types: heading, paragraph, list, checklist, table, callout, phrase, step, flow, question_group, key_values, chain, two_column, card, footer.",
   "inline_markup": "Within text fields: **bold**, _italic_, [VERIFY] for unverified items, ______ for blanks you must fill in the field.",
-  "parts": "Parts I–VI reproduce the six working documents in full; front_matter holds the cover notes, at-a-glance map, day cards and contents; appendices holds A1–A3.",
-  "extractions": "question_index (81 numbered questions), questions_by_person, sites, day_cards, glossary, checklists, verification are convenience extracts of the same content found in the parts."
+  "parts": "Parts I–VII reproduce the seven working documents in full (Part VII is the FY 2026-27 official-data pack); front_matter holds the cover notes, at-a-glance map, day cards and contents; appendices holds A1–A3.",
+  "extractions": "question_index (81 numbered questions), questions_by_person, sites, day_cards, glossary, checklists, verification, official_data (tariff/subsidy/performance/RDSS tables from Part VII) are convenience extracts of the same content found in the parts."
  },
  "sources": {
   "organisation": [

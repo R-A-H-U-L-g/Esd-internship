@@ -24,6 +24,11 @@
     <string name="action_journal">Write journal</string>
     <string name="action_photos">Add photo</string>
     <string name="action_tools">Checklists</string>
+    <string name="quick_journal">Journal</string>
+    <string name="quick_photo">Add photo</string>
+    <string name="quick_tools">Checklist</string>
+    <string name="toggle_journal">Journal</string>
+    <string name="toggle_photos">Photos</string>
 
     <string name="journal_hint">Five lines — one per day:\n1. Date · place / person\n2. What I observed\n3. Numbers I recorded\n4. Doubt for tomorrow\n5. Who helped me</string>
     <string name="journal_empty">No journal entries yet.\nWrite tonight\'s five lines — the report writes itself.</string>
