@@ -5,6 +5,9 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -25,11 +28,32 @@ jobs:
         run: chmod +x gradlew
 
       - name: Build debug APK
-        run: ./gradlew assembleDebug --no-daemon
+        run: |
+          set +e
+          ./gradlew assembleDebug --no-daemon 2>&1 | tee build.log
+          status=${PIPESTATUS[0]}
+          if [ "$status" -ne 0 ]; then
+            echo "Build failed with exit $status — surfacing key lines as annotations"
+            grep -E "(^e: |error:|FAILURE:|What went wrong|Caused by:|Execution failed|Could not|A problem occurred)" build.log \
+              | head -60 | sed 's/^/::error::/' || true
+          fi
+          exit $status
 
       - name: Upload APK
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: MyInternshipDiary-debug-apk
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+
+      - name: Push full build log to ci-logs branch
+        if: failure()
+        run: |
+          mkdir -p ci-logs
+          cp build.log "ci-logs/build-${{ github.run_id }}.log" 2>/dev/null || echo "no build.log captured" > "ci-logs/build-${{ github.run_id }}.log"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ci-logs
+          git commit -m "ci: build log for run ${{ github.run_id }}" || true
+          git push --force origin HEAD:ci-logs || true
