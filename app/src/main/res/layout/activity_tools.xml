@@ -9,10 +9,11 @@
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
-        android:background="@color/primary"
+        android:background="@color/surface"
         app:navigationIcon="@drawable/ic_back"
         app:title="Checklists &amp; glossary"
-        app:titleTextColor="@color/on_primary" />
+        android:elevation="4dp"
+        app:titleTextAppearance="@style/ToolbarTitle" />
 
     <ScrollView
         android:layout_width="match_parent"

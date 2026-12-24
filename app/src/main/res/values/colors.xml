@@ -1,22 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="primary">#1565C0</color>
-    <color name="primary_dark">#0D47A1</color>
-    <color name="primary_light">#E3F2FD</color>
+    <!-- Best-Flutter-UI-Templates (fitness/hotel) palette -->
+    <color name="primary">#2633C5</color>
+    <color name="primary_dark">#1A237E</color>
+    <color name="primary_light">#E8EAF6</color>
+    <color name="sky">#00B6F0</color>
+    <color name="background">#F2F3F8</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Amber stays functional: safety banners, badges, streak -->
     <color name="accent">#FFC107</color>
     <color name="accent_dark">#FF8F00</color>
-    <color name="background">#FAFAFA</color>
-    <color name="surface">#FFFFFF</color>
+    <color name="amber_bg">#FFF8E1</color>
+
     <color name="on_primary">#FFFFFF</color>
     <color name="on_secondary">#FFFFFF</color>
-    <color name="on_surface">#212121</color>
-    <color name="text_primary">#212121</color>
-    <color name="text_secondary">#616161</color>
-    <color name="divider">#BDBDBD</color>
+    <color name="on_surface">#253840</color>
+    <color name="text_primary">#17262A</color>
+    <color name="text_secondary">#4A6572</color>
+    <color name="divider">#E0E0E0</color>
     <color name="stroke_normal">#9E9E9E</color>
     <color name="green">#2E7D32</color>
-    <color name="amber_bg">#FFF8E1</color>
     <color name="red">#C62828</color>
-    <color name="badge_off">#9E9E9E</color>
+    <color name="badge_off">#767676</color>
     <color name="transparent">#00000000</color>
 </resources>
