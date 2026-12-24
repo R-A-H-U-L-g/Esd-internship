@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Internship Diary</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_journey">Journey</string>
+    <string name="tab_questions">Questions</string>
+    <string name="tab_diary">Diary</string>
+
+    <string name="slogan">SBPDCL Buxar · 4-week vocational training</string>
+    <string name="open_site">Open site guide</string>
+    <string name="secure_this">Secure this</string>
+    <string name="safety">Safety</string>
+    <string name="key_person">Key person</string>
+    <string name="mark_secured">Mark as secured</string>
+    <string name="secured">Secured ✓</string>
+    <string name="not_secured">Not secured yet</string>
+
+    <string name="stats_sites">Sites</string>
+    <string name="stats_answers">Answers</string>
+    <string name="stats_photos">Photos</string>
+    <string name="stats_streak">Streak</string>
+
+    <string name="quick_actions">Quick actions</string>
+    <string name="action_journal">Write journal</string>
+    <string name="action_photos">Add photo</string>
+    <string name="action_tools">Checklists</string>
+
+    <string name="journal_hint">Five lines — one per day:\n1. Date · place / person\n2. What I observed\n3. Numbers I recorded\n4. Doubt for tomorrow\n5. Who helped me</string>
+    <string name="journal_empty">No journal entries yet.\nWrite tonight\'s five lines — the report writes itself.</string>
+    <string name="photos_empty">No visit photos yet.\nTap + to click and save a photo from any physical visit.</string>
+    <string name="questions_empty">No questions in this filter.</string>
+
+    <string name="add_question">Add question</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit_journal">Journal — today\'s five lines</string>
+
+    <string name="notif_channel">Daily reminders</string>
+    <string name="notif_permission_rationale">Allow notifications so the app can remind you of today\'s site and your evening journal.</string>
+
+    <string name="day_of_training">Training day %1$d of %2$d</string>
+    <string name="before_start">Training starts %1$s — preview Site 1.</string>
+    <string name="training_done">Training complete — revisit your journey any time 🎉</string>
+    <string name="questions_for_site">Questions to ask (%1$d)</string>
+    <string name="daily_self_check">Daily self-check (resets every day)</string>
+    <string name="carry_list">Carry list</string>
+    <string name="final_check">Before you submit</string>
+    <string name="glossary">Glossary — words that must not slip in viva</string>
+    <string name="five_ask">The five-ask ritual</string>
+    <string name="journey_header">Five sites · one visit each</string>
+    <string name="tools_button">Checklists &amp; glossary</string>
+    <string name="badge_first_photo">📷 First photo</string>
+    <string name="badge_first_answer">❓ First answer</string>
+    <string name="badge_streak3">🔥 3-day streak</string>
+    <string name="badge_journal10">✍️ 10 journal days</string>
+    <string name="badge_site1">🏆 Site 1 secured</string>
+    <string name="badge_all_sites">⭐ All 5 sites secured</string>
+    <string name="badges">Badges</string>
+    <string name="no_badges_yet">Earn badges: add your first photo, answer a question, keep a streak.</string>
+    <string name="secured_dialog_title">Site %1$d secured!</string>
+    <string name="secured_dialog_msg">Goal achieved: %1$s\nKeep collecting numbers — the report writes itself.</string>
+    <string name="photo_hint">Tap a photo to view · long-press to delete</string>
+</resources>
