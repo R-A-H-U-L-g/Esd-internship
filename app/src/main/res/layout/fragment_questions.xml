@@ -27,7 +27,7 @@
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipAll"
-                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    style="@style/App.Chip.Choice"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:checked="true"
@@ -35,49 +35,49 @@
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipS1"
-                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    style="@style/App.Chip.Choice"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Site 1" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipS2"
-                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    style="@style/App.Chip.Choice"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Site 2" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipS3"
-                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    style="@style/App.Chip.Choice"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Site 3" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipS4"
-                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    style="@style/App.Chip.Choice"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Site 4" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipS5"
-                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    style="@style/App.Chip.Choice"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Site 5" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipEveryone"
-                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    style="@style/App.Chip.Choice"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Everyone" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipMine"
-                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    style="@style/App.Chip.Choice"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="My Qs" />

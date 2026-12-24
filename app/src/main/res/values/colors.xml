@@ -8,11 +8,15 @@
     <color name="background">#FAFAFA</color>
     <color name="surface">#FFFFFF</color>
     <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_surface">#212121</color>
     <color name="text_primary">#212121</color>
     <color name="text_secondary">#616161</color>
     <color name="divider">#BDBDBD</color>
+    <color name="stroke_normal">#9E9E9E</color>
     <color name="green">#2E7D32</color>
     <color name="amber_bg">#FFF8E1</color>
     <color name="red">#C62828</color>
     <color name="badge_off">#9E9E9E</color>
+    <color name="transparent">#00000000</color>
 </resources>

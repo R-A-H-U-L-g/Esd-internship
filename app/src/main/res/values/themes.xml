@@ -4,9 +4,14 @@
         <item name="colorPrimary">@color/primary</item>
         <item name="colorPrimaryDark">@color/primary_dark</item>
         <item name="colorPrimaryVariant">@color/primary_dark</item>
-        <item name="colorSecondary">@color/accent</item>
-        <item name="colorSecondaryVariant">@color/accent_dark</item>
-        <item name="colorAccent">@color/accent</item>
+        <!-- Interactive accent = brand blue so buttons/chips/checkboxes are always
+             clearly visible on the light background. Amber (@color/accent) stays as a
+             hardcoded highlight for safety banners, badges and streaks only. -->
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorSecondaryVariant">@color/primary_dark</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="colorOnSurface">@color/on_surface</item>
         <item name="colorSurface">@color/surface</item>
         <item name="colorOnPrimary">@color/on_primary</item>
         <item name="android:colorBackground">@color/background</item>
@@ -15,5 +20,26 @@
         <item name="android:statusBarColor">@color/primary_dark</item>
         <item name="android:windowBackground">@color/background</item>
         <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+        <item name="chipStyle">@style/App.Chip.Choice</item>
+    </style>
+
+    <!-- Outlined buttons: dark readable label, visible grey border, and a LIGHT blue
+         selected fill (never a dark/solid block). Icons follow the same selector so
+         they are never white-on-white. -->
+    <style name="Widget.MaterialComponents.Button.OutlinedButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/btn_outlined_text</item>
+        <item name="iconTint">@color/btn_outlined_text</item>
+        <item name="strokeColor">@color/btn_outlined_stroke</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="backgroundTint">@color/btn_outlined_bg</item>
+    </style>
+
+    <!-- Filter chips: same rule — selection reads as a light blue tint + blue label. -->
+    <style name="App.Chip.Choice" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconTint">@color/primary_dark</item>
     </style>
 </resources>
