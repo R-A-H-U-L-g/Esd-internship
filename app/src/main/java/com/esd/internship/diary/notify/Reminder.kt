@@ -24,7 +24,7 @@ object Reminder {
 
     const val ACTION_MORNING = "com.esd.internship.diary.MORNING"
     const val ACTION_EVENING = "com.esd.internship.diary.EVENING"
-    private const val CHANNEL_ID = "daily_reminders"
+    const val CHANNEL_ID = "daily_reminders"
 
     fun scheduleAll(context: Context) {
         schedule(context, ACTION_MORNING, 8, 30, 101)
