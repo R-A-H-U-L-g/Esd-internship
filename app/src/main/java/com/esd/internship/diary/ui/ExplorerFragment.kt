@@ -450,7 +450,7 @@ class ExplorerFragment : Fragment() {
         setTextColor(color)
         if (bold) typeface = Typeface.DEFAULT_BOLD
         if (ls > 0f) {
-            if (ls >= 1f) lineSpacingMultiplier = ls else letterSpacing = ls
+            if (ls >= 1f) setLineSpacing(0f, ls) else letterSpacing = ls
         }
         this.gravity = gravity
         layoutParams = LinearLayout.LayoutParams(
