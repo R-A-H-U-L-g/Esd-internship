@@ -66,4 +66,5 @@
     <string name="secured_dialog_title">Site %1$d secured!</string>
     <string name="secured_dialog_msg">Goal achieved: %1$s\nKeep collecting numbers — the report writes itself.</string>
     <string name="photo_hint">Tap a photo to view · long-press to delete</string>
+    <string name="tab_explore">Engg Explore</string>
 </resources>
