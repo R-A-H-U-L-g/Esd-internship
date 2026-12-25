@@ -13,6 +13,7 @@ import com.esd.internship.diary.data.Store
 import com.esd.internship.diary.databinding.ActivityMainBinding
 import com.esd.internship.diary.notify.Reminder
 import com.esd.internship.diary.ui.DiaryFragment
+import com.esd.internship.diary.ui.ExplorerFragment
 import com.esd.internship.diary.ui.JourneyFragment
 import com.esd.internship.diary.ui.QuestionsFragment
 import com.esd.internship.diary.ui.TodayFragment
@@ -39,6 +40,7 @@ class MainActivity : AppCompatActivity() {
                 R.id.nav_journey -> selectTab(JourneyFragment(), getString(R.string.tab_journey))
                 R.id.nav_questions -> selectTab(QuestionsFragment(), getString(R.string.tab_questions))
                 R.id.nav_diary -> selectTab(DiaryFragment(), getString(R.string.tab_diary))
+                R.id.nav_explore -> selectTab(ExplorerFragment(), getString(R.string.tab_explore))
             }
             true
         }

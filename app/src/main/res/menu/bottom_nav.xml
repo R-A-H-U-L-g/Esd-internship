@@ -16,4 +16,8 @@
         android:id="@+id/nav_diary"
         android:icon="@drawable/ic_diary"
         android:title="@string/tab_diary" />
+    <item
+        android:id="@+id/nav_explore"
+        android:icon="@drawable/ic_explore"
+        android:title="@string/tab_explore" />
 </menu>
